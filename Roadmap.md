@@ -50,4 +50,6 @@
 ## Items
 * Character inventory
 * Item spawner/events
-
+## Content
+* Privacy policy
+* Over 18 disclaimer/message
