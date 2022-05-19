@@ -22,12 +22,16 @@
 * "Global" world actions
 * Enter/exit world
 * Display characters in world
-### Rooms
+## Rooms
 * Create room
 * Edit room
 * Manage room connections
 * Room to room movement
 * Autonomous events/world creator scripting
+## Description macro language
+* Pronouns
+* Plurality
+* Name (subject and object)
 ## Characters
 * Character sheets
   * Descriptive
