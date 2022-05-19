@@ -3,6 +3,7 @@
 * User logins
 * User events
 * "Public" chats -> discord
+* Extra full Discord ID (w/ descriminator)
 ## Administration/Moderation
 * Ban user
 * Unban user
