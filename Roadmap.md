@@ -1,7 +1,41 @@
 ## Discord Integration
-## User Administration
-## Moderation
+## User Administration/Moderation
+* Ban user
+* Unban user
+* Silence user
+* Mute user
+* Delete user
 ## Worlds
+* Create/edit world
+* World access (private, public, invite)
+* Associate dice system with world
+* "Global" world actions
+### Rooms
+* Create room
+* Edit room
+* Manage room connections
+* Autonomous events/world creator scripting
 ## Characters
+* Character sheets
+** Descriptive
+** Mechanical
+* Character management
+* Associate character with world
+* Character parties
 ## Text chat
+* Global chat
+* World chat
+* Room chat
+* Group/party chat
+* Private message/DMs
+## Mechanics
+* Dice roller
+* Manage dice systems
+* Character events
+** Hit Points/death
+** Money
+** Give/remove items
+## Items
+* Character inventory
+* Item spawner/events
 
