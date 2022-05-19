@@ -4,6 +4,7 @@
 * User events
 * "Public" chats -> discord
 * Extra full Discord ID (w/ descriminator)
+* E-mail verified discord user for login
 * Verified server membership on Yggdrasil Discord
 ## Administration/Moderation
 * Ban user
