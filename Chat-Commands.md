@@ -11,3 +11,4 @@
 | /drop all \<target>              | Attempts to drop all \<target> noun from inventory      |
 | /drop [#] \<target>              | Attempts to drop # (or 1) \<target> noun from inventory |
 | /inventory                      | Displays character inventory                           |
+| /roll <expression>              | Generates a random dice roll                           |
