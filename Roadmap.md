@@ -65,3 +65,6 @@
 ## Content
 * Privacy policy
 * Over 18 disclaimer/message
+## General
+* Mobile friendliness/Responsiveness
+* Accessibility
