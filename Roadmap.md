@@ -13,6 +13,7 @@
 * System news
 * Account details (initial login, last login)
 * User roles/permissions
+* User display name (prompt on initial login)
 ## Worlds
 * Create/edit world
 * World access (private, public, invite)
