@@ -1,8 +1,8 @@
 | Command                         | Description                                            |
 |---------------------------------|--------------------------------------------------------|
-| <message>                       | Says the message in 'local' range                      |
-| /shout <message>                | Shouts the message in 'shout' range                    |
-| /murmur <message>               | Says the message in 'murmur' range                     |
+| \<message>                       | Says the message in 'local' range                      |
+| /shout \<message>                | Shouts the message in 'shout' range                    |
+| /murmur \<message>               | Says the message in 'murmur' range                     |
 | /whisper <character>, <message> | Sends a private message to <character>                 |
 | /me <message>                   | Emotes an action                                       |
 | /look [<target>]                | Show short description for room or <target> noun       |
