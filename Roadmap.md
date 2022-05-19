@@ -1,4 +1,8 @@
 ## Discord Integration
+* User administration events
+* User logins
+* User events
+* "Public" chats -> discord
 ## Administration/Moderation
 * Ban user
 * Unban user
