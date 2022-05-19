@@ -11,6 +11,7 @@
 * Delete user
 * Broadcast
 * System news
+* Account details (initial login, last login)
 ## Worlds
 * Create/edit world
 * World access (private, public, invite)
