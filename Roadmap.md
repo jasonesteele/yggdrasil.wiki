@@ -50,6 +50,7 @@
 * Private message/DMs
 * Emojis
 * Profanity filter
+* <x> is typing indicators
 ## Mechanics
 * Dice roller
 * Manage dice systems
