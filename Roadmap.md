@@ -12,6 +12,7 @@
 * Broadcast
 * System news
 * Account details (initial login, last login)
+* User roles/permissions
 ## Worlds
 * Create/edit world
 * World access (private, public, invite)
