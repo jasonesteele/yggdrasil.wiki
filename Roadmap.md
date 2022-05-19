@@ -17,8 +17,8 @@
 * Autonomous events/world creator scripting
 ## Characters
 * Character sheets
-** Descriptive
-** Mechanical
+  * Descriptive
+  * Mechanical
 * Character management
 * Associate character with world
 * Character parties
