@@ -37,6 +37,7 @@
 * Room chat
 * Group/party chat
 * Private message/DMs
+* Emojis
 ## Mechanics
 * Dice roller
 * Manage dice systems
