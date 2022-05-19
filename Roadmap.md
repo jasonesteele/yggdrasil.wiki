@@ -47,6 +47,7 @@
 * Group/party chat
 * Private message/DMs
 * Emojis
+* Profanity filter
 ## Mechanics
 * Dice roller
 * Manage dice systems
