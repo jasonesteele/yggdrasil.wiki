@@ -16,10 +16,13 @@
 * World access (private, public, invite)
 * Associate dice system with world
 * "Global" world actions
+* Enter/exit world
+* Display characters in world
 ### Rooms
 * Create room
 * Edit room
 * Manage room connections
+* Room to room movement
 * Autonomous events/world creator scripting
 ## Characters
 * Character sheets
@@ -41,6 +44,7 @@
 ** Hit Points/death
 ** Money
 ** Give/remove items
+* Combat (ranged vs melee)
 ## Items
 * Character inventory
 * Item spawner/events
