@@ -1,10 +1,12 @@
 ## Discord Integration
-## User Administration/Moderation
+## Administration/Moderation
 * Ban user
 * Unban user
 * Silence user
 * Mute user
 * Delete user
+* Broadcast
+* System news
 ## Worlds
 * Create/edit world
 * World access (private, public, invite)
