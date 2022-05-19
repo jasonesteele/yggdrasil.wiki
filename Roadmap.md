@@ -43,9 +43,9 @@
 * Dice roller
 * Manage dice systems
 * Character events
-** Hit Points/death
-** Money
-** Give/remove items
+ * Hit Points/death
+ * Money
+ * Give/remove items
 * Combat (ranged vs melee)
 ## Items
 * Character inventory
