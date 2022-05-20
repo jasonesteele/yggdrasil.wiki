@@ -51,6 +51,8 @@
 * Emojis
 * Profanity filter
 * <x> is typing indicators
+* Limit on chat size
+* Scrolling chat/history (with limits)
 ## Mechanics
 * Dice roller
 * Manage dice systems
